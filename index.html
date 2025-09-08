@@ -1,0 +1,58 @@
+/* Thème sombre */
+.copy-button-dark {
+    background-color: #323130;
+    color: white;
+    border: 1px solid #605e5c;
+}
+
+.copy-button-dark:hover {
+    background-color: #201f1e;
+}
+
+/* Thème aux couleurs de votre entreprise */
+.copy-button-company {
+    background-color: #ff6b35; /* Orange */
+    color: white;
+    border: none;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.copy-button-company:hover {
+    background-color: #e55a2b;
+    transform: translateY(-1px);
+}
+
+/* Version compacte */
+.copy-container-compact {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 10px;
+}
+
+.copy-container-compact .url-display {
+    flex: 1;
+    min-width: 200px;
+}
+
+.copy-container-compact .copy-button {
+    flex-shrink: 0;
+    white-space: nowrap;
+}
+
+/* Version avec icône plus moderne */
+.copy-button-modern {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border: none;
+    border-radius: 8px;
+    padding: 12px 20px;
+    color: white;
+    font-weight: 500;
+    box-shadow: 0 4px 15px rgba(102, 126, 234, 0.4);
+    transition: all 0.3s ease;
+}
+
+.copy-button-modern:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(102, 126, 234, 0.6);
+}
